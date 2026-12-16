@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    background-color:#74c899;
+    font-family: "League Spartan", sans-serif;
+    color: #c61919;
+}
+
+#header {
+    Background-color: #01621a;
+text-align: center;
+  padding: 50px 20px;
+  font-size: 48px;
+}
+#footer{
+  Background-color: #7d0000;
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+  font-weight: bolder;
+  font-size: x-large;
+}
+
+.category {
+  padding: 50px 20px;
+}
+
+#starters {
+  Background-color: #c61919;
+}
+
+#starters{
+    color: yellow;
+}
+
+#starters h2, 
+#starters .price {
+  color: yellow;
+  font-family: "League Spartan", sans-serif;
+}
+
+#mains{
+  background-color: #c61919;
+}
+
+#mains{
+    color: #f0c14b;
+}
+
+#mains h2,
+#mains .price {
+  color: #f0c14b;
+  font-family: "League Spartan", sans-serif;
+}
+
+#Sweets {
+  background-color: #ff5757;
+}
+
+#Sweets  {
+    color: black;
+}
+
+#Sweets h2, 
+#Sweets .price {
+  color:Black;
+}
+
+  #Refreshers {
+  background-color: #ff5757;
+}
+
+#Refreshers h2,
+#Refreshers .price {
+  color: Black;
+}
+
+#Refreshers{
+  color: black;
+}
+
+.category h2, 
+.category ul {
+  Max-width: 600px
+  margin-left: auto;
+  margin-right: auto;
+}
